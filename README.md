@@ -83,7 +83,7 @@ npm run dev:web
 
 لینک مورد انتظار بعد از Deploy موفق:
 
-`https://rasoolbahadran-stack.github.io/metal-ledger/`
+`https://bahadran-fullstack.github.io/metal-ledger/`
 
 این URL تا اجرای موفق Workflow و فعال‌کردن GitHub Pages قابل تأیید نیست.
 
